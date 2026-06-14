@@ -67,7 +67,7 @@ params:
     enabled: true
     title: "Yiğit Demiralp"
     subtitle: "iOS Developer at Miateknoloji. Notes on Swift, tooling, and the craft of shipping software."
-    imageUrl: ""
+    imageUrl: "https://github.com/ertodebana.png"
     imageWidth: 120
     imageHeight: 120
     imageTitle: "Yiğit Demiralp"
