@@ -10,10 +10,10 @@ const year = new Date().getFullYear();
 	<div class="me-0 sm:me-4">
 		&copy; {year} {siteConfig.author}
 	</div>
-	<nav aria-label="Footer" class="sm:divide-muted flex gap-x-2 sm:gap-x-0 sm:divide-x">
+	<nav aria-label="Footer" class="flex gap-x-2 sm:gap-x-0">
 		{
 			menuLinks.map((link) => (
-				<a class="hover:text-global-text px-4 py-2 hover:underline sm:py-0" href={link.path}>
+				<a class="hover:text-global-text px-4 py-2 transition-colors duration-200 sm:py-0" href={link.path}>
 					{link.title}
 				</a>
 			))
